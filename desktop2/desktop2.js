@@ -10,7 +10,7 @@ function signout() {
         // localStorage.clear();
         
         // Navigate to index.html in desktop1 folder (relative path)
-        window.location.href = "../desktop1/index.html";
+        window.location.href = "C:/Users/Lenovo/Desktop/phantom agents/index.html";
     }
 }
 
